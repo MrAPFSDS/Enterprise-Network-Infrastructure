@@ -12,12 +12,12 @@ for a fictional IT and technology solutions company.
 The project covers headquarters, branch office and
 remote workforce connectivity.
 
-## Network Topology
+## Initial Network Topology
 
 The following diagram represents the initial network topology
 of the proposed enterprise infrastructure.
 
-![Enterprise Network Topology](assets/diagrams/Network-Diagram.svg)
+![Initial Enterprise Network Topology](assets/diagrams/Network-Diagram.svg)
 
 ## Planned Technologies
 

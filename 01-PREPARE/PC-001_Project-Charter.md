@@ -29,7 +29,7 @@
 
 This project focuses on designing, implementing and validating a simulated enterprise network infrastructure for a fictional IT and technology solutions company. The proposed environment includes a headquarters, one branch office and remote field employees.
 
-The proposed infrastructure will use Cisco routers and switches at the headquarters, Huawei routers and switches at the branch office, and a FortiGate firewalls for network security. PNETLab will be used to simulate the network environment. The project aims to provide secure and reliable network connectivity, network segmentation, centralized services, monitoring and configuration backup.
+The proposed infrastructure will use Cisco routers and switches at the headquarters, Huawei routers and switches at the branch office, and a FortiGate firewall for network security. PNETLab will be used to simulate the network environment. The project aims to provide secure and reliable network connectivity, network segmentation, centralized services, monitoring and configuration backup.
 
 The project will be documented and validated through network designs, device configurations, testing procedures and technical reports as part of a professional portfolio.
 

@@ -22,7 +22,7 @@ of the proposed enterprise infrastructure.
 ## Planned Technologies
 
 - HQ: Cisco Routers and Switches
-- Branch: Huawei Routers and Switches
+- Branch: Cisco Routers and Switches
 - Security: FortiGate Firewall
 - Simulation Platform: PNETLab
 
@@ -42,7 +42,7 @@ The project follows the Cisco PPDIOO lifecycle:
 | Phase | Status |
 |---|---|
 | PREPARE | Initial Charter Draft Completed |
-| PLAN | Not Started |
+| PLAN | Started |
 | DESIGN | Not Started |
 | IMPLEMENT | Not Started |
 | OPERATE | Not Started |
